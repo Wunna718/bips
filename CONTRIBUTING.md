@@ -10,3 +10,4 @@ and then run in the root directory:
 ```bash
 typos
 ```
+[![CodeQL Advanced](https://github.com/Wunna718/bips/actions/workflows/codeql.yml/badge.svg?branch=%60YeWunnaHein%60.md&event=branch_protection_rule)](https://github.com/Wunna718/bips/actions/workflows/codeql.yml)
